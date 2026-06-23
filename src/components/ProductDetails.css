@@ -1,0 +1,99 @@
+.product-details {
+  padding: 5rem 5%;
+  display: flex;
+  justify-content: center;
+}
+
+.details-container {
+  max-width: 800px;
+  width: 100%;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.breadcrumbs {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.details-info h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.price-large {
+  font-size: 2rem;
+  color: var(--accent-blue);
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.desc {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.selector-group {
+  margin-bottom: 2rem;
+}
+
+.selector-group h4 {
+  margin-bottom: 1rem;
+  font-weight: 400;
+  color: #ccc;
+}
+
+.color-options {
+  display: flex;
+  gap: 1rem;
+}
+
+.color-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s;
+}
+
+.color-circle.active {
+  transform: scale(1.1);
+  border-color: #fff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.size-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.size-btn {
+  background: transparent;
+  border: 1px solid var(--card-border);
+  color: var(--text-primary);
+  width: 60px;
+  height: 50px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.size-btn:hover {
+  border-color: var(--accent-neon);
+}
+
+.size-btn.active {
+  background: var(--text-primary);
+  color: var(--bg-color);
+  font-weight: 800;
+}
+
+.full-width {
+  width: 100%;
+  margin-top: 1rem;
+}
